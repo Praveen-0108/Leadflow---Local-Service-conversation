@@ -1,0 +1,6 @@
+{
+  "name": "LeadFlow - Local Service Conversion Engine",
+  "description": "An interactive, conversion-optimized local service business website design kit. Features real-world lead capture layouts, UX heatmaps, conversion-focused forms, and live analytics matching HVAC, plumbing, and electrical niches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
